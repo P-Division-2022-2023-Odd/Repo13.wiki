@@ -3,8 +3,6 @@
 
  A cookie mould maker machine is a machine used for creating mould that covers various bakery items.
 
-![Cupcake paper mould](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz5Md6yck_pMcoCkanXzZmJKNKwwXxAGByTg&usqp=CAU)
-
 ![Semi auto cupcake mould machine](https://sc02.alicdn.com/kf/Hfdc575780f0048ff8046d38d3ba4531dz/222232543/Hfdc575780f0048ff8046d38d3ba4531dz.jpg_.webp)
 
  ## How does this machine work?
